@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr"> <!-- Déclare le document HTML et la langue française -->
+<head>
+    <meta charset="UTF-8"> <!-- Encodage des caractères en UTF-8 -->
+    <title>Google</title> <!-- Titre affiché dans l’onglet du navigateur -->
+    <link rel="stylesheet" href="style.css"> <!-- Lien vers le fichier CSS externe -->
+</head>
+
+<body>
+    <!-- NAVBAR / barre de navigation en haut -->
+    <div class="navbar">
+        <!-- Lien vers Gmail -->
+        <a class="nav-line" href="https://gmail.com">Gmail</a>
+        <!-- Lien vers Google Images -->
+        <a class="nav-line" href="https://images.google.com">Images</a>
+
+        <!-- Icone "Applications Google" (les 9 petits carrés) -->
+        <a href="https://www.google.com/intl/fr/about/products/" class="apps-icon">
+            <div></div><div></div><div></div>
+            <div></div><div></div><div></div>
+            <div></div><div></div><div></div>
+        </a>
+
+        <!-- Profil utilisateur, ici juste un cercle avec la lettre D -->
+        <a href="#"><div class="profile">D</div></a>
+    </div>
+
+    <!-- CENTRE de la page : logo, barre de recherche et boutons -->
+    <div class="center">
+
+        <!-- Logo Google avec lettres colorées -->
+        <div class="logo">
+            <span class="blue">G</span>
+            <span class="red">o</span>
+            <span class="yellow">o</span>
+            <span class="blue">g</span>
+            <span class="green">l</span>
+            <span class="red">e</span>
+        </div>
+
+        <!-- FORM GOOGLE : barre de recherche -->
+        <form action="https://www.google.com/search" method="GET">
+            <div class="search-container">
+                <!-- Icône de recherche 🔍 -->
+                <span>🔍</span>
+
+                <!-- Champ de saisie pour la recherche -->
+                <input type="text" name="q" class="search-input">
+
+                <!-- Microphone (Google Voice Search) -->
+                <a href="https://www.google.com/voice" class="icon-link">🎤</a>
+
+                <!-- Google Lens (appareil photo) -->
+                <a href="https://lens.google.com/" class="icon-link">📷</a>
+            </div>
+
+            <!-- Boutons "Recherche Google" et "J'ai de la chance" -->
+            <div class="buttons">
+                <button type="submit">Recherche Google</button>
+                <button type="submit" name="btnI">J'ai de la chance</button>
+            </div>
+        </form>
+
+        <!-- Zone d'informations sous la barre de recherche -->
+        <div class="info-zone">
+
+            <!-- Événement spécial, lien vers conseils Safer Internet Day -->
+            <div class="event">
+                Safer Internet Day: <a href="#">découvrez 5 conseils pour protéger les plus jeunes en ligne 🛡️</a>
+            </div>
+
+            <!-- Informations sur la disponibilité de Google dans d’autres langues -->
+            <div class="lang">
+                Google disponible en :
+                <a href="#">Wolof</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER / pied de page -->
+    <div class="footer">
+        <!-- Partie haute du footer : localisation -->
+        <div class="footer-top">Sénégal</div>
+
+        <!-- Partie basse du footer : liens -->
+        <div class="footer-bottom">
+            <!-- Liens de gauche -->
+            <div>
+                <a href="#">À propos</a>
+                <a href="#">Publicité</a>
+                <a href="#">Entreprise</a>
+                <a href="#">Comment fonctionne la recherche Google ?</a>
+            </div>
+
+            <!-- Liens de droite -->
+            <div>
+                <a href="#">Confidentialité</a>
+                <a href="#">Conditions</a>
+                <a href="#">Paramètres</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
